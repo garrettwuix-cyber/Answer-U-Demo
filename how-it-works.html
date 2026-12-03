@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Answer U works | Answer U</title>
+<meta name="description" content="Ask, get an answer, and get connected. See how Answer U helps University of Utah students find the right office.">
+<meta name="theme-color" content="#c30000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23c30000'/%3E%3Ctext x='16' y='24' font-size='22' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='white'%3EU%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-how">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+    <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+    <symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+    <symbol id="i-volume-x" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></symbol>
+    <symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+    <symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
+    <symbol id="i-heart-pulse" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-life-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+  </defs>
+</svg>
+
+<div class="announce" data-announce>
+  <div class="container announce__inner">
+    <a href="how-it-works.html#visit">Extended help desk hours during finals week&nbsp; →</a>
+    <button type="button" class="announce__close" aria-label="Dismiss announcement">×</button>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="The University of Utah, Answer U home">
+      <img src="assets/logo-utah.png" width="185" height="69" alt="The University of Utah">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-menu"/></svg></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+      <a data-nav="resources" href="resources.html">Resources</a>
+      <a data-nav="how" aria-current="page" href="how-it-works.html">How it works</a>
+      <a data-nav="team" href="our-team.html">Our team</a>
+      <a data-nav="faq" href="faq.html">FAQ</a>
+      <button class="btn btn--red nav-cta" type="button" data-open="ask">Ask a question</button>
+    </nav>
+    <div class="site-header__actions">
+      <button class="btn btn--red" type="button" data-open="ask">Ask a question</button>
+    </div>
+  </div>
+</header>
+
+
+<main id="main">
+
+  <section class="video-hero" aria-label="Answer U promo video" data-video-hero>
+    <h1 class="sr-only">How Answer U works</h1>
+    <video id="promo" class="video-hero__video" playsinline muted loop preload="metadata" poster="assets/hero-video-poster.png" aria-label="Answer U promo video. Ask anything, navigate everything.">
+      <source src="assets/answer-u-promo.mp4" type="video/mp4">
+      Your browser can't play this video.
+    </video>
+    <button type="button" class="video-hero__big" data-video-big aria-label="Play promo video" hidden><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></button>
+    <div class="video-hero__bar" aria-hidden="true"><span data-video-progress></span></div>
+    <div class="video-hero__controls">
+      <button type="button" data-video-toggle aria-label="Pause video"><svg class="icon icon--fill" aria-hidden="true" focusable="false"><use href="#i-pause"/></svg></button>
+      <button type="button" data-video-mute aria-label="Unmute video"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-volume-x"/></svg></button>
+      <button type="button" data-video-restart aria-label="Restart video"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-rotate-ccw"/></svg></button>
+    </div>
+  </section>
+
+  <section class="steps" aria-labelledby="steps-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2 class="h2" id="steps-title">Three steps to an answer</h2>
+      </div>
+      <ol class="steps__list">
+        <li class="step">
+          <span class="step__num" aria-hidden="true">1</span>
+          <h3>Ask</h3>
+          <p>Send a question, chat, call, or stop by. Whatever is easiest.</p>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">2</span>
+          <h3>We Answer</h3>
+          <p>A real person on the Answer U team looks into it.</p>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">3</span>
+          <h3>Get connected</h3>
+          <p>You get an answer, or a warm handoff to the right office.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="band-title">
+  <div class="container band__inner">
+    <div class="band__copy">
+      <h2 id="band-title">Stuck on something right now?</h2>
+      <p>Send us your question and skip the runaround.</p>
+      <img class="band__illustration" src="assets/illustration-question.png" width="333" height="333" alt="" loading="lazy">
+    </div>
+    <div class="band__form">
+      <form class="ask-form" data-ask-form novalidate>
+        <div class="field field--email">
+          <label class="field__label" for="band-email">Your Email</label>
+          <div class="combo" data-combo>
+            <input id="band-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@utah.edu" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="band-email-list">
+            <button type="button" class="combo__btn combo__clear" aria-label="Clear email" hidden><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+            <button type="button" class="combo__btn combo__toggle" aria-label="Show email suggestions" tabindex="-1"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></button>
+            <ul class="combo__list" id="band-email-list" role="listbox" hidden></ul>
+          </div>
+          <p class="field__error" role="alert" hidden></p>
+        </div>
+        <div class="field field--area">
+          <div class="field__row"><label class="field__label" for="band-comment">Comment</label><span class="field__hint">optional</span></div>
+          <textarea id="band-comment" name="comment" placeholder="Write your comment here" rows="4"></textarea>
+        </div>
+        <button class="btn btn--red" type="submit">Ask a question</button>
+        <p class="band__note">Takes under 2 minutes</p>
+      </form>
+      <div class="form-success" data-ask-success hidden tabindex="-1">
+        <svg class="icon " aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg>
+        <h3>Question received</h3>
+        <p>An Answer U team member will follow up at the email you gave us.</p>
+        <p class="form-success__demo">Prototype note: this form isn't connected to email yet.</p>
+        <button type="button" class="btn btn--outline is-bordered" data-ask-reset>Ask another question</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="container visit__inner">
+      <div class="visit__copy">
+        <p class="eyebrow">VISIT US</p>
+        <h2 class="h2" id="visit-title">Answer U @ the J. Willard Marriott Library</h2>
+        <p class="visit__address">295 S 1500 E, Salt Lake City, UT 84112<br>Info desks at the entrances · Knowledge Commons, level 2</p>
+        <p class="visit__hours">Drop in anytime during library hours · <a href="https://lib.utah.edu/" target="_blank" rel="noopener">See current Marriott Library hours<span class="sr-only"> (opens in a new tab)</span></a></p>
+        <a class="btn btn--outline is-bordered" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Willard+Marriott+Library+295+S+1500+E+Salt+Lake+City+UT+84112" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <div class="visit__media">
+        <img src="assets/library-aerial.png" width="560" height="320" alt="The J. Willard Marriott Library with the Salt Lake City skyline behind it" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="sep" aria-label="Program partner">
+  <div class="container sep__inner">
+    <div class="sep__logo" aria-hidden="true">SEP</div>
+    <p>Answer U is part of the Student Experience Project (SEP). <a href="faq.html#sep">Learn more about SEP →</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__cols">
+      <address class="site-footer__address">
+        <strong>Answer U @ the Marriott Library</strong>
+        <span>295 S 1500 E, SLC UT 84112-0860</span>
+        <a href="tel:+18015818558">801-581-8558</a>
+        <a href="mailto:answer-u@lists.utah.edu">answer-u@lists.utah.edu</a>
+      </address>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="index.html#reach">Get help</a>
+        <a href="resources.html">Topics</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="our-team.html">Our team</a>
+        <a href="https://answeru.utah.edu/answer-u-student-support-services-advisory-group/" target="_blank" rel="noopener">Advisory group</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <ul class="social" aria-label="University of Utah on social media">
+        <li><a href="https://www.instagram.com/uofutah/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="https://www.facebook.com/universityofutah" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/school/university-of-utah/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg></a></li>
+        <li><a href="https://www.youtube.com/universityofutah" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-youtube"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="site-footer__legal">
+      <span>© 2026 The University of Utah</span>
+      <span class="site-footer__legal-links">
+        <a href="https://www.utah.edu/nondiscrimination/" target="_blank" rel="noopener">Nondiscrimination &amp; Accessibility</a> ·
+        <a href="https://www.utah.edu/disclaimer/" target="_blank" rel="noopener">Disclaimer</a> ·
+        <a href="https://www.utah.edu/privacy/" target="_blank" rel="noopener">Privacy</a> ·
+        <a href="https://attheu.utah.edu/" target="_blank" rel="noopener">Media Contacts</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Ask a question -->
+<dialog class="modal" id="dlg-ask" aria-labelledby="dlg-ask-title">
+  <button type="button" class="modal__close" data-close aria-label="Close"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+  <div class="modal__body">
+    <form class="ask-form" data-ask-form novalidate>
+      <h2 id="dlg-ask-title">Ask a question</h2>
+      <p class="modal__lead">Tell us what's going on and an Answer U team member will follow up. No question is too small.</p>
+      <div class="field field--email">
+        <label class="field__label" for="ask-email">Your Email</label>
+        <div class="combo" data-combo>
+          <input id="ask-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@utah.edu" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ask-email-list">
+          <button type="button" class="combo__btn combo__clear" aria-label="Clear email" hidden><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+          <button type="button" class="combo__btn combo__toggle" aria-label="Show email suggestions" tabindex="-1"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></button>
+          <ul class="combo__list" id="ask-email-list" role="listbox" hidden></ul>
+        </div>
+        <p class="field__error" role="alert" hidden></p>
+      </div>
+      <div class="field field--area">
+        <div class="field__row"><label class="field__label" for="ask-comment">Your question</label></div>
+        <textarea id="ask-comment" name="comment" placeholder="Write your question here" rows="5" required></textarea>
+        <p class="field__error" role="alert" hidden></p>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--red" type="submit">Ask a question</button>
+        <span class="band__note">Takes under 2 minutes</span>
+      </div>
+    </form>
+    <div class="form-success" data-ask-success hidden tabindex="-1">
+      <svg class="icon " aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg>
+      <h3>Question received</h3>
+      <p>An Answer U team member will follow up at the email you gave us.</p>
+      <p class="form-success__demo">Prototype note: this form isn't connected to email yet.</p>
+      <button type="button" class="btn btn--outline is-bordered" data-close>Close</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Notify me (virtual consultations) -->
+<dialog class="modal" id="dlg-notify" aria-labelledby="dlg-notify-title">
+  <button type="button" class="modal__close" data-close aria-label="Close"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+  <div class="modal__body">
+    <form class="ask-form" data-notify-form novalidate>
+      <h2 id="dlg-notify-title">Virtual consultations are coming soon</h2>
+      <p class="modal__lead">Leave your email and we'll let you know when you can book a video consultation with Answer U.</p>
+      <div class="field field--email">
+        <label class="field__label" for="notify-email">Your Email</label>
+        <input class="field__input" id="notify-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@utah.edu" required>
+        <p class="field__error" role="alert" hidden></p>
+      </div>
+      <div class="modal__actions"><button class="btn btn--red" type="submit">Notify me</button></div>
+    </form>
+    <div class="form-success" data-notify-success hidden tabindex="-1">
+      <svg class="icon " aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg>
+      <h3>You're on the list</h3>
+      <p>We'll email you when virtual consultations open.</p>
+      <p class="form-success__demo">Prototype note: this form isn't connected to email yet.</p>
+      <button type="button" class="btn btn--outline is-bordered" data-close>Close</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Chat -->
+<section class="chat" id="chat" aria-label="Chat with the University Information Assistant" hidden>
+  <header class="chat__head">
+    <div>
+      <strong>University Information Assistant</strong>
+      <span>Demo assistant · not a live service</span>
+    </div>
+    <button type="button" class="chat__close" data-chat-close aria-label="Close chat"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-x"/></svg></button>
+  </header>
+  <div class="chat__log" id="chat-log" role="log" aria-live="polite"></div>
+  <div class="chat__chips" id="chat-chips"></div>
+  <form class="chat__form" id="chat-form" autocomplete="off">
+    <label class="sr-only" for="chat-input">Type your question</label>
+    <input id="chat-input" type="text" placeholder="Type your question" maxlength="240">
+    <button type="submit" aria-label="Send"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-send"/></svg></button>
+  </form>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="resources-data">[{"title":"Academic Support and Success","offices":[{"name":"Academic Advising","url":"https://advising.utah.edu/"},{"name":"English Language Institute","url":"https://eli.utah.edu/"},{"name":"Learning Abroad","url":"https://learningabroad.utah.edu/"},{"name":"Office of Undergraduate Studies","url":"https://us.utah.edu/"}]},{"title":"Financial and Administrative Services","offices":[{"name":"Admissions","url":"https://admissions.utah.edu/"},{"name":"Financial Aid and Scholarships","url":"https://financialaid.utah.edu/"},{"name":"Financial Wellness Center","url":"https://financialwellness.utah.edu/"},{"name":"Office of the Bursar","url":"https://bursar.utah.edu/"},{"name":"Registrar","url":"https://registrar.utah.edu/"}]},{"title":"Health and Wellness","offices":[{"name":"Basic Needs Collective","url":"https://wellness.utah.edu/programs/basic-needs/index.php"},{"name":"Center for Campus Wellness","url":"https://wellness.utah.edu/"},{"name":"Student Mental Health Resources","url":"https://studentaffairs.utah.edu/mental-health-resources.php"},{"name":"University Counseling Center","url":"https://counselingcenter.utah.edu/"}]},{"title":"Career and Professional Development","offices":[{"name":"Career Coaching","url":"https://careers.utah.edu/"}]},{"title":"Engagement and Involvement","offices":[{"name":"Bennion Center for Community Engagement","url":"https://bennioncenter.utah.edu/"},{"name":"Campus Connect","url":"https://campusconnect.utah.edu/home_login"},{"name":"Center for Community and Cultural Engagement","url":"https://culture.utah.edu/"},{"name":"Center for Native Excellence and Tribal Engagement","url":"https://nativeexcellence.utah.edu/"},{"name":"Dream Center","url":"https://dream.utah.edu/"},{"name":"Fraternity and Sorority Life","url":"https://fraternityandsororitylife.utah.edu/"}]},{"title":"Student Support","offices":[{"name":"Center for Disability and Access","url":"https://disability.utah.edu/"},{"name":"International Student and Scholar Services","url":"https://isss.utah.edu/"},{"name":"Office of the Dean of Students","url":"https://deanofstudents.utah.edu/"},{"name":"Student Parent Support Center","url":"https://childcare.utah.edu/"},{"name":"Veterans Support Center","url":"https://veterans.utah.edu/"}]}]</script>
+<script src="js/config.js"></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
+

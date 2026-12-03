@@ -1,0 +1,67 @@
+<!--@title How Answer U works | Answer U-->
+<!--@description Ask, get an answer, and get connected. See how Answer U helps University of Utah students find the right office.-->
+<!--@active how-->
+{{> head}}
+<main id="main">
+
+  <section class="video-hero" aria-label="Answer U promo video" data-video-hero>
+    <h1 class="sr-only">How Answer U works</h1>
+    <video id="promo" class="video-hero__video" playsinline muted loop preload="metadata" poster="assets/hero-video-poster.png" aria-label="Answer U promo video. Ask anything, navigate everything.">
+      <source src="assets/answer-u-promo.mp4" type="video/mp4">
+      Your browser can't play this video.
+    </video>
+    <button type="button" class="video-hero__big" data-video-big aria-label="Play promo video" hidden>{{icon:play:icon--fill}}</button>
+    <div class="video-hero__bar" aria-hidden="true"><span data-video-progress></span></div>
+    <div class="video-hero__controls">
+      <button type="button" data-video-toggle aria-label="Pause video">{{icon:pause:icon--fill}}</button>
+      <button type="button" data-video-mute aria-label="Unmute video">{{icon:volume-x}}</button>
+      <button type="button" data-video-restart aria-label="Restart video">{{icon:rotate-ccw}}</button>
+    </div>
+  </section>
+
+  <section class="steps" aria-labelledby="steps-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2 class="h2" id="steps-title">Three steps to an answer</h2>
+      </div>
+      <ol class="steps__list">
+        <li class="step">
+          <span class="step__num" aria-hidden="true">1</span>
+          <h3>Ask</h3>
+          <p>Send a question, chat, call, or stop by. Whatever is easiest.</p>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">2</span>
+          <h3>We Answer</h3>
+          <p>A real person on the Answer U team looks into it.</p>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">3</span>
+          <h3>Get connected</h3>
+          <p>You get an answer, or a warm handoff to the right office.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  {{> band}}
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="container visit__inner">
+      <div class="visit__copy">
+        <p class="eyebrow">VISIT US</p>
+        <h2 class="h2" id="visit-title">Answer U @ the J. Willard Marriott Library</h2>
+        <p class="visit__address">295 S 1500 E, Salt Lake City, UT 84112<br>Info desks at the entrances · Knowledge Commons, level 2</p>
+        <p class="visit__hours">Drop in anytime during library hours · <a href="https://lib.utah.edu/" target="_blank" rel="noopener">See current Marriott Library hours<span class="sr-only"> (opens in a new tab)</span></a></p>
+        <a class="btn btn--outline is-bordered" href="https://www.google.com/maps/search/?api=1&amp;query=J.+Willard+Marriott+Library+295+S+1500+E+Salt+Lake+City+UT+84112" target="_blank" rel="noopener">Get directions<span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+      <div class="visit__media">
+        <img src="assets/library-aerial.png" width="560" height="320" alt="The J. Willard Marriott Library with the Salt Lake City skyline behind it" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  {{> sep}}
+</main>
+{{> tail}}

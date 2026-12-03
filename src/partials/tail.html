@@ -1,0 +1,87 @@
+{{> footer}}
+
+<!-- Ask a question -->
+<dialog class="modal" id="dlg-ask" aria-labelledby="dlg-ask-title">
+  <button type="button" class="modal__close" data-close aria-label="Close">{{icon:x}}</button>
+  <div class="modal__body">
+    <form class="ask-form" data-ask-form novalidate>
+      <h2 id="dlg-ask-title">Ask a question</h2>
+      <p class="modal__lead">Tell us what's going on and an Answer U team member will follow up. No question is too small.</p>
+      <div class="field field--email">
+        <label class="field__label" for="ask-email">Your Email</label>
+        <div class="combo" data-combo>
+          <input id="ask-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@utah.edu" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ask-email-list">
+          <button type="button" class="combo__btn combo__clear" aria-label="Clear email" hidden>{{icon:x}}</button>
+          <button type="button" class="combo__btn combo__toggle" aria-label="Show email suggestions" tabindex="-1">{{icon:chevron-down}}</button>
+          <ul class="combo__list" id="ask-email-list" role="listbox" hidden></ul>
+        </div>
+        <p class="field__error" role="alert" hidden></p>
+      </div>
+      <div class="field field--area">
+        <div class="field__row"><label class="field__label" for="ask-comment">Your question</label></div>
+        <textarea id="ask-comment" name="comment" placeholder="Write your question here" rows="5" required></textarea>
+        <p class="field__error" role="alert" hidden></p>
+      </div>
+      <div class="modal__actions">
+        <button class="btn btn--red" type="submit">Ask a question</button>
+        <span class="band__note">Takes under 2 minutes</span>
+      </div>
+    </form>
+    <div class="form-success" data-ask-success hidden tabindex="-1">
+      {{icon:circle-check}}
+      <h3>Question received</h3>
+      <p>An Answer U team member will follow up at the email you gave us.</p>
+      <p class="form-success__demo">Prototype note: this form isn't connected to email yet.</p>
+      <button type="button" class="btn btn--outline is-bordered" data-close>Close</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Notify me (virtual consultations) -->
+<dialog class="modal" id="dlg-notify" aria-labelledby="dlg-notify-title">
+  <button type="button" class="modal__close" data-close aria-label="Close">{{icon:x}}</button>
+  <div class="modal__body">
+    <form class="ask-form" data-notify-form novalidate>
+      <h2 id="dlg-notify-title">Virtual consultations are coming soon</h2>
+      <p class="modal__lead">Leave your email and we'll let you know when you can book a video consultation with Answer U.</p>
+      <div class="field field--email">
+        <label class="field__label" for="notify-email">Your Email</label>
+        <input class="field__input" id="notify-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@utah.edu" required>
+        <p class="field__error" role="alert" hidden></p>
+      </div>
+      <div class="modal__actions"><button class="btn btn--red" type="submit">Notify me</button></div>
+    </form>
+    <div class="form-success" data-notify-success hidden tabindex="-1">
+      {{icon:circle-check}}
+      <h3>You're on the list</h3>
+      <p>We'll email you when virtual consultations open.</p>
+      <p class="form-success__demo">Prototype note: this form isn't connected to email yet.</p>
+      <button type="button" class="btn btn--outline is-bordered" data-close>Close</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Chat -->
+<section class="chat" id="chat" aria-label="Chat with the University Information Assistant" hidden>
+  <header class="chat__head">
+    <div>
+      <strong>University Information Assistant</strong>
+      <span>Demo assistant · not a live service</span>
+    </div>
+    <button type="button" class="chat__close" data-chat-close aria-label="Close chat">{{icon:x}}</button>
+  </header>
+  <div class="chat__log" id="chat-log" role="log" aria-live="polite"></div>
+  <div class="chat__chips" id="chat-chips"></div>
+  <form class="chat__form" id="chat-form" autocomplete="off">
+    <label class="sr-only" for="chat-input">Type your question</label>
+    <input id="chat-input" type="text" placeholder="Type your question" maxlength="240">
+    <button type="submit" aria-label="Send">{{icon:send}}</button>
+  </form>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="resources-data">{{@data}}</script>
+<script src="js/config.js"></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

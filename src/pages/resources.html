@@ -1,0 +1,38 @@
+<!--@title Resources | Answer U-->
+<!--@description Campus resources and support offices at the University of Utah, grouped by what you need help with.-->
+<!--@active resources-->
+{{> head}}
+<main id="main">
+
+  <section class="listing listing--resources" aria-labelledby="res-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">RESOURCES</p>
+        <h1 class="h2" id="res-title">Campus resources and support offices</h1>
+        <p class="lead">Find the right office for classes, money, health, and more. Not sure which one fits? Ask Answer U and we'll point you there.</p>
+      </div>
+
+      <form class="pill-search" role="search" data-filter-form>
+        <label class="sr-only" for="res-search">Search offices and services</label>
+        <input id="res-search" type="search" placeholder="SEARCH OFFICES AND SERVICES" autocomplete="off" data-filter-input>
+        <span class="pill-search__icon">{{icon:search}}</span>
+      </form>
+      <p class="sr-only" role="status" aria-live="polite" data-filter-status></p>
+
+      <div class="popular" data-popular>
+        <p class="eyebrow">POPULAR</p>
+        <div class="chips">
+          {{@chips}}
+        </div>
+      </div>
+
+      <div class="cats" data-accordion data-multi data-filter-list data-open-first>
+        {{@resources}}
+      </div>
+      <p class="empty" data-filter-empty hidden>No offices match that search. <button type="button" class="linklike" data-open="ask">Ask Answer U and we'll point you there →</button></p>
+    </div>
+  </section>
+
+  {{> band}}
+</main>
+{{> tail}}

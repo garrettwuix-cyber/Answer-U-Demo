@@ -1,0 +1,33 @@
+<!--@title Our team | Answer U-->
+<!--@description Meet the Answer U team at the J. Willard Marriott Library.-->
+<!--@active team-->
+{{> head}}
+<main id="main">
+
+  <section class="team-hero" aria-labelledby="team-title">
+    <div class="container">
+      <p class="team-hero__eyebrow">OUR TEAM</p>
+      <h1 id="team-title">Our Team is Your Team</h1>
+    </div>
+  </section>
+
+  <div class="team-list" data-team>
+    {{@team}}
+  </div>
+
+  <section class="band band--dark" aria-labelledby="team-cta-title">
+    <div class="container band--dark__inner">
+      <div>
+        <h2 id="team-cta-title">Stuck on something right now?</h2>
+        <p>Send us your question and skip the runaround.</p>
+      </div>
+      <div class="band--dark__cta">
+        <button type="button" class="btn btn--red" data-open="ask">Ask a question</button>
+        <span>Takes under 2 minutes</span>
+      </div>
+    </div>
+  </section>
+
+  {{> sep}}
+</main>
+{{> tail}}

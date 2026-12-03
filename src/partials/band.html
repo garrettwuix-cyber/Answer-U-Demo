@@ -1,0 +1,36 @@
+<section class="band" aria-labelledby="band-title">
+  <div class="container band__inner">
+    <div class="band__copy">
+      <h2 id="band-title">Stuck on something right now?</h2>
+      <p>Send us your question and skip the runaround.</p>
+      <img class="band__illustration" src="assets/illustration-question.png" width="333" height="333" alt="" loading="lazy">
+    </div>
+    <div class="band__form">
+      <form class="ask-form" data-ask-form novalidate>
+        <div class="field field--email">
+          <label class="field__label" for="band-email">Your Email</label>
+          <div class="combo" data-combo>
+            <input id="band-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@utah.edu" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="band-email-list">
+            <button type="button" class="combo__btn combo__clear" aria-label="Clear email" hidden>{{icon:x}}</button>
+            <button type="button" class="combo__btn combo__toggle" aria-label="Show email suggestions" tabindex="-1">{{icon:chevron-down}}</button>
+            <ul class="combo__list" id="band-email-list" role="listbox" hidden></ul>
+          </div>
+          <p class="field__error" role="alert" hidden></p>
+        </div>
+        <div class="field field--area">
+          <div class="field__row"><label class="field__label" for="band-comment">Comment</label><span class="field__hint">optional</span></div>
+          <textarea id="band-comment" name="comment" placeholder="Write your comment here" rows="4"></textarea>
+        </div>
+        <button class="btn btn--red" type="submit">Ask a question</button>
+        <p class="band__note">Takes under 2 minutes</p>
+      </form>
+      <div class="form-success" data-ask-success hidden tabindex="-1">
+        {{icon:circle-check}}
+        <h3>Question received</h3>
+        <p>An Answer U team member will follow up at the email you gave us.</p>
+        <p class="form-success__demo">Prototype note: this form isn't connected to email yet.</p>
+        <button type="button" class="btn btn--outline is-bordered" data-ask-reset>Ask another question</button>
+      </div>
+    </div>
+  </div>
+</section>

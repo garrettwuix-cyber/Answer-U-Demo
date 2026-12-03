@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Michael Chen",
+    "role": "Answer U Specialist, Academic Support",
+    "bio": "Michael helps students sort out registration, advising, and degree planning questions, and connects them with the right advising office when they need more than a quick answer.",
+    "more": "When a class change feels tangled or a hold is blocking your schedule, he'll walk through the steps with you and make sure you leave knowing who to talk to next."
+  },
+  {
+    "name": "Jessica Tran",
+    "role": "Answer U Specialist, Financial Questions",
+    "bio": "Jessica guides students through tuition, financial aid, and payment questions, explaining how each process works and pointing to the office that can act on it.",
+    "more": "She is the person to ask when a bill or an aid status doesn't make sense, and she'll help you gather what you need before you contact the office."
+  },
+  {
+    "name": "Alicia Patel",
+    "role": "Answer U Specialist, Health and Wellness",
+    "bio": "Alicia connects students with wellness, counseling, and basic needs resources, and helps them find support that fits what they're dealing with right now.",
+    "more": "If you aren't sure where to turn, start with her. She listens first, then points you to the right place without sending you in circles."
+  },
+  {
+    "name": "David Kim",
+    "role": "Answer U Specialist, Housing and Campus Life",
+    "bio": "David helps students with housing, getting involved on campus, and finding their community, from clubs and events to student organizations.",
+    "more": "New to campus or just looking for something to join? He'll help you find options that match your interests and schedule."
+  },
+  {
+    "name": "Sarah Lopez",
+    "role": "Answer U Specialist, Student Support",
+    "bio": "Sarah helps students find support services, from accessibility and accommodations to international student resources and help for student parents.",
+    "more": "She makes warm handoffs, so you don't have to explain your situation over and over to every office you contact."
+  },
+  {
+    "name": "Daniel Ramirez",
+    "role": "Answer U Coordinator, Operations",
+    "bio": "Daniel keeps the Answer U desk running and works with campus partners to keep referral paths clear, current, and easy for students to follow.",
+    "more": "He also keeps our resource list up to date, so when we point you to an office, the contact details are right."
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "academic",
+    "title": "Academic Support and Success",
+    "icon": "graduation-cap",
+    "offices": [
+      { "name": "Academic Advising", "url": "https://advising.utah.edu/", "desc": "Plan your degree, choose classes, and talk through changes to your major." },
+      { "name": "English Language Institute", "url": "https://eli.utah.edu/", "desc": "English language courses and support for international students." },
+      { "name": "Learning Abroad", "url": "https://learningabroad.utah.edu/", "desc": "Study, intern, or volunteer abroad, with help on programs and funding." },
+      { "name": "Office of Undergraduate Studies", "url": "https://us.utah.edu/", "desc": "Undergraduate programs, general education, and academic success support." }
+    ]
+  },
+  {
+    "id": "financial",
+    "title": "Financial and Administrative Services",
+    "icon": "banknote",
+    "offices": [
+      { "name": "Admissions", "url": "https://admissions.utah.edu/", "desc": "Applications, deadlines, and admission questions." },
+      { "name": "Financial Aid and Scholarships", "url": "https://financialaid.utah.edu/", "desc": "Aid, scholarships, loans, and help with your financial aid status." },
+      { "name": "Financial Wellness Center", "url": "https://financialwellness.utah.edu/", "desc": "Budgeting, debt, and money coaching for students." },
+      { "name": "Office of the Bursar", "url": "https://bursar.utah.edu/", "desc": "Tuition and fee bills, payments, and payment plans." },
+      { "name": "Registrar", "url": "https://registrar.utah.edu/", "desc": "Registration, records, transcripts, and enrollment verification." }
+    ]
+  },
+  {
+    "id": "health",
+    "title": "Health and Wellness",
+    "icon": "heart-pulse",
+    "offices": [
+      { "name": "Basic Needs Collective", "url": "https://wellness.utah.edu/programs/basic-needs/index.php", "desc": "Support with food, housing, and other basic needs." },
+      { "name": "Center for Campus Wellness", "url": "https://wellness.utah.edu/", "desc": "Wellness programs, health education, and campus health resources." },
+      { "name": "Student Mental Health Resources", "url": "https://studentaffairs.utah.edu/mental-health-resources.php", "desc": "Where to find mental health support on and off campus." },
+      { "name": "University Counseling Center", "url": "https://counselingcenter.utah.edu/", "desc": "Counseling and crisis support for students." }
+    ]
+  },
+  {
+    "id": "career",
+    "title": "Career and Professional Development",
+    "icon": "briefcase",
+    "offices": [
+      { "name": "Career Coaching", "url": "https://careers.utah.edu/", "desc": "Career coaching, resumes, and help finding jobs and internships." }
+    ]
+  },
+  {
+    "id": "engagement",
+    "title": "Engagement and Involvement",
+    "icon": "users",
+    "offices": [
+      { "name": "Bennion Center for Community Engagement", "url": "https://bennioncenter.utah.edu/", "desc": "Service, volunteering, and community partnerships." },
+      { "name": "Campus Connect", "url": "https://campusconnect.utah.edu/home_login", "desc": "Find clubs, events, and student organizations." },
+      { "name": "Center for Community and Cultural Engagement", "url": "https://culture.utah.edu/", "desc": "Cultural programs, community spaces, and identity-based support." },
+      { "name": "Center for Native Excellence and Tribal Engagement", "url": "https://nativeexcellence.utah.edu/", "desc": "Support and community for Native students." },
+      { "name": "Dream Center", "url": "https://dream.utah.edu/", "desc": "Support for undocumented and mixed-status students." },
+      { "name": "Fraternity and Sorority Life", "url": "https://fraternityandsororitylife.utah.edu/", "desc": "Chapters, recruitment, and leadership in Greek life." }
+    ]
+  },
+  {
+    "id": "support",
+    "title": "Student Support",
+    "icon": "life-buoy",
+    "offices": [
+      { "name": "Center for Disability and Access", "url": "https://disability.utah.edu/", "desc": "Accommodations and access support for students with disabilities." },
+      { "name": "International Student and Scholar Services", "url": "https://isss.utah.edu/", "desc": "Visas, immigration advising, and support for international students." },
+      { "name": "Office of the Dean of Students", "url": "https://deanofstudents.utah.edu/", "desc": "Help with personal challenges, conflicts, and university policies." },
+      { "name": "Student Parent Support Center", "url": "https://childcare.utah.edu/", "desc": "Child care resources and support for student parents." },
+      { "name": "Veterans Support Center", "url": "https://veterans.utah.edu/", "desc": "Support for student veterans and military-connected students." }
+    ]
+  }
+]

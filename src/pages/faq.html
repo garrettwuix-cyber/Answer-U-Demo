@@ -1,0 +1,30 @@
+<!--@title FAQ | Answer U-->
+<!--@description Common questions about Answer U, who answers, how fast you'll hear back, and what happens if we can't solve it.-->
+<!--@active faq-->
+{{> head}}
+<main id="main">
+
+  <section class="listing" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h1 class="h2" id="faq-title">Common questions</h1>
+      </div>
+
+      <form class="pill-search" role="search" data-filter-form>
+        <label class="sr-only" for="faq-search">Search the FAQ</label>
+        <input id="faq-search" type="search" placeholder="SEARCH" autocomplete="off" data-filter-input>
+        <span class="pill-search__icon">{{icon:search}}</span>
+      </form>
+      <p class="sr-only" role="status" aria-live="polite" data-filter-status></p>
+
+      <div class="accordion" data-accordion data-filter-list>
+        {{@faq}}
+      </div>
+      <p class="empty" data-filter-empty hidden>No questions match that search. <button type="button" class="linklike" data-open="ask">Ask Answer U instead →</button></p>
+    </div>
+  </section>
+
+  {{> band}}
+</main>
+{{> tail}}

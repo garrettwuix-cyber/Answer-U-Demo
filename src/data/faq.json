@@ -1,0 +1,27 @@
+[
+  {
+    "id": "questions",
+    "q": "What kinds of questions can I ask?",
+    "a": "Anything about getting help at the U: classes and registration, financial aid, housing, health and wellness, or campus resources. You can bring a specific question, like how to get a hold removed, or a general one, like \"I'm overwhelmed and don't know where to start.\" If it isn't on the list, ask anyway."
+  },
+  {
+    "id": "who",
+    "q": "Who answers my question?",
+    "a": "A real person on the Answer U team. Our staff work out of the J. Willard Marriott Library and are trained to answer common questions, explain university processes, and connect you with the right office."
+  },
+  {
+    "id": "speed",
+    "q": "How fast will I hear back?",
+    "a": "In person, by phone, and by chat are the quickest ways to get help. If you send a question by email or through the form, a team member follows up at the address you give us."
+  },
+  {
+    "id": "handoff",
+    "q": "What if Answer U can't solve it?",
+    "a": "You get a warm handoff to the right office. Answer U doesn't replace any campus office. We help you reach the people who can solve it, so you don't have to work out who owns your question on your own."
+  },
+  {
+    "id": "sep",
+    "q": "What is the Student Experience Project?",
+    "a": "The Student Experience Project (SEP) is a university-wide effort to make getting help easier and more connected. Answer U is part of it."
+  }
+]
