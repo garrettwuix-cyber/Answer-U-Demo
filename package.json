@@ -5,7 +5,7 @@
   "description": "Answer U (University of Utah) website prototype, built from the Low Fidelity Figma page.",
   "type": "module",
   "scripts": {
-    "build": "node build.mjs",
-    "start": "npx serve ."
+    "build": "node build.mjs && node deploy.mjs",
+    "start": "node build.mjs && npx serve ."
   }
 }
