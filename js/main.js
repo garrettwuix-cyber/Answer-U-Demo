@@ -411,8 +411,9 @@
       chatInput.value = '';
       reply(v);
     });
-    $('[data-chat-close]', chat).addEventListener('click', () => { chat.hidden = true; });
-    chat.addEventListener('keydown', (e) => { if (e.key === 'Escape') chat.hidden = true; });
+    const closeChat = () => { chat.hidden = true; const f = $('#chat-fab'); if (f) f.focus(); };
+    $('[data-chat-close]', chat).addEventListener('click', closeChat);
+    chat.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeChat(); });
   }
 
   /* ---------- open triggers ---------- */

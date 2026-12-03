@@ -139,16 +139,17 @@ ol, ul { padding: 0; list-style: none; }
 .reach-card a:hover, .reach-card button:hover { color: var(--red); }
 
 .chat-fab {
-  position: absolute; right: 40px; top: 21px; width: 82px; height: 82px; border-radius: 50%;
-  display: grid; place-items: center; background: var(--red); color: #fff; border: 0; font-size: 34px;
-  box-shadow: 0 8px 22px rgba(195, 0, 0, .28); transition: transform .15s, background .15s; z-index: 5;
+  position: fixed; right: 24px; bottom: 24px; width: 68px; height: 68px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--red); color: #fff; border: 0; font-size: 30px;
+  box-shadow: 0 8px 22px rgba(195, 0, 0, .35); transition: transform .15s, background .15s; z-index: 140;
 }
 .chat-fab:hover { background: var(--red-hover); transform: scale(1.06); }
+.chat:not([hidden]) + .chat-fab { display: none; }
 
 /* ---------- video hero (How it works) ---------- */
 .video-hero { position: relative; width: 100%; background: #111; aspect-ratio: 16 / 9; max-height: min(810px, 85vh); overflow: hidden; }
 .video-hero__video { width: 100%; height: 100%; object-fit: contain; display: block; }
-.video-hero__controls { position: absolute; right: 24px; bottom: 24px; display: flex; gap: 8px; z-index: 2; }
+.video-hero__controls { position: absolute; left: 24px; bottom: 24px; display: flex; gap: 8px; z-index: 2; }
 .video-hero__controls button {
   width: 44px; height: 44px; border-radius: 50%; border: 0; display: grid; place-items: center;
   background: rgba(20, 20, 20, .66); color: #fff; font-size: 20px; backdrop-filter: blur(6px);
@@ -401,7 +402,6 @@ ol, ul { padding: 0; list-style: none; }
   .collage { position: relative; left: auto; top: auto; width: 520px; max-width: 100%; height: 400px; margin: 0; }
   .collage__scribble, .collage__arrow { display: none; }
   .reach__cards { grid-template-columns: repeat(3, 1fr); }
-  .chat-fab { top: 12px; right: 24px; width: 64px; height: 64px; font-size: 28px; }
   .band__inner { flex-direction: column; align-items: flex-start; }
   .band__form { width: 100%; }
   .band__illustration { width: 240px; height: 240px; }
@@ -457,8 +457,9 @@ ol, ul { padding: 0; list-style: none; }
   .visit { padding-block: 56px; }
   .sep__inner { flex-direction: column; align-items: flex-start; gap: 16px; }
   .video-hero { min-height: 0; }
-  .video-hero__controls { right: 12px; bottom: 12px; }
+  .video-hero__controls { left: 12px; bottom: 12px; }
   .chat { right: 8px; bottom: 8px; }
+  .chat-fab { right: 16px; bottom: 16px; width: 58px; height: 58px; font-size: 26px; }
 }
 
 @media (max-width: 480px) {
